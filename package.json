@@ -1,0 +1,10 @@
+{
+  "name": "ai-vision-compute-cost-calculator",
+  "private": true,
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client --include=dev && npm run build",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "test": "npm test --prefix engine && npm test --prefix server"
+  }
+}

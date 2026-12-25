@@ -1,0 +1,9 @@
+node_modules/
+client/dist/
+server/data/
+server/.env
+_demo_backup/
+_to_delete/
+**/.env
+**/.env.*
+!**/.env.example

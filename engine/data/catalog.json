@@ -1,0 +1,1634 @@
+{
+ "insights": [
+  {
+   "id": "crossover",
+   "text": "{a} costs less than {b} only up to month {month}."
+  },
+  {
+   "id": "gap",
+   "text": "{a} is the cheapest option: {gap} less than {b} over {years}."
+  },
+  {
+   "id": "largest",
+   "text": "{line} is {share}% of the {option} total, the largest single line."
+  },
+  {
+   "id": "assumed",
+   "text": "{share}% of the {option} cost rests on assumed or list values. A real quote for {line} would narrow the range most."
+  },
+  {
+   "id": "quality",
+   "text": "Video quality is not enough for {count} camera role and use case pair(s)."
+  },
+  {
+   "id": "peak",
+   "text": "{option} needs {peak} at peak against {normal} in normal hours."
+  }
+ ],
+ "dataAsOf": "2026-12-01",
+ "benchmarks": [
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detector-nano-cpu",
+   "step": "detector",
+   "model": "nano",
+   "device": "cpu",
+   "ms": 56.1,
+   "tag": "V",
+   "source": "SRS Appendix B (YOLO11 and YOLO26 tests)",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detector-nano-t4",
+   "step": "detector",
+   "model": "nano",
+   "device": "t4",
+   "ms": 1.5,
+   "tag": "V",
+   "source": "SRS Appendix B (YOLO11 and YOLO26 tests)",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detector-nano-pi5",
+   "step": "detector",
+   "model": "nano",
+   "device": "pi5",
+   "ms": 67,
+   "tag": "V",
+   "source": "SRS Appendix B (YOLO11 and YOLO26 tests)",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detector-nano-orin",
+   "step": "detector",
+   "model": "nano",
+   "device": "orin",
+   "ms": 4.6,
+   "tag": "V",
+   "source": "SRS Appendix B (YOLO11 and YOLO26 tests)",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detector-small-cpu",
+   "step": "detector",
+   "model": "small",
+   "device": "cpu",
+   "ms": 90,
+   "tag": "V",
+   "source": "SRS Appendix B (YOLO11 and YOLO26 tests)",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detector-small-t4",
+   "step": "detector",
+   "model": "small",
+   "device": "t4",
+   "ms": 2.5,
+   "tag": "V",
+   "source": "SRS Appendix B (YOLO11 and YOLO26 tests)",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detector-small-pi5",
+   "step": "detector",
+   "model": "small",
+   "device": "pi5",
+   "ms": 172.9,
+   "tag": "V",
+   "source": "SRS Appendix B (YOLO11 and YOLO26 tests)",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detector-small-orin",
+   "step": "detector",
+   "model": "small",
+   "device": "orin",
+   "ms": 7.2,
+   "tag": "V",
+   "source": "SRS Appendix B (YOLO11 and YOLO26 tests)",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detector-medium-cpu",
+   "step": "detector",
+   "model": "medium",
+   "device": "cpu",
+   "ms": 183.2,
+   "tag": "V",
+   "source": "SRS Appendix B (YOLO11 and YOLO26 tests)",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detector-medium-t4",
+   "step": "detector",
+   "model": "medium",
+   "device": "t4",
+   "ms": 4.7,
+   "tag": "V",
+   "source": "SRS Appendix B (YOLO11 and YOLO26 tests)",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detector-large-cpu",
+   "step": "detector",
+   "model": "large",
+   "device": "cpu",
+   "ms": 238.6,
+   "tag": "V",
+   "source": "SRS Appendix B (YOLO11 and YOLO26 tests)",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detector-large-t4",
+   "step": "detector",
+   "model": "large",
+   "device": "t4",
+   "ms": 6.2,
+   "tag": "V",
+   "source": "SRS Appendix B (YOLO11 and YOLO26 tests)",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detector-xlarge-cpu",
+   "step": "detector",
+   "model": "xlarge",
+   "device": "cpu",
+   "ms": 462.8,
+   "tag": "V",
+   "source": "SRS Appendix B (YOLO11 and YOLO26 tests)",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detector-xlarge-t4",
+   "step": "detector",
+   "model": "xlarge",
+   "device": "t4",
+   "ms": 11.3,
+   "tag": "V",
+   "source": "SRS Appendix B (YOLO11 and YOLO26 tests)",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "tracker-bytetrack-any",
+   "step": "tracker",
+   "model": "bytetrack",
+   "device": "any",
+   "ms": 1,
+   "tag": "A",
+   "source": "Placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "faceDetector-scrfd-0.5g-any",
+   "step": "faceDetector",
+   "model": "scrfd-0.5g",
+   "device": "any",
+   "ms": 3.6,
+   "tag": "U",
+   "source": "SCRFD 0.5G, unverified",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "faceRecognizer-arcface-r50-any",
+   "step": "faceRecognizer",
+   "model": "arcface-r50",
+   "device": "any",
+   "ms": 5,
+   "tag": "A",
+   "source": "Placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "ageGender-head-any",
+   "step": "ageGender",
+   "model": "head",
+   "device": "any",
+   "ms": 2,
+   "tag": "A",
+   "source": "Placeholder",
+   "date": "2026-12-01"
+  }
+ ],
+ "hardware": [
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "orin",
+   "name": "Jetson Orin Nano Super",
+   "type": "edge",
+   "powerW": 25,
+   "memoryGB": 8,
+   "maxStreams": null,
+   "channels": null,
+   "priceId": "orin-kit",
+   "source": "Spec 5.5",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "t4",
+   "name": "T4 cloud instance (g4dn.xlarge)",
+   "type": "cloud",
+   "powerW": null,
+   "memoryGB": 16,
+   "maxStreams": null,
+   "channels": null,
+   "priceId": "aws-ondemand",
+   "source": "Spec 5.5",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "t4server",
+   "name": "T4 GPU server",
+   "type": "server",
+   "powerW": null,
+   "memoryGB": 16,
+   "maxStreams": null,
+   "channels": null,
+   "priceId": "t4-server",
+   "source": "Spec 5.5",
+   "date": "2026-12-01",
+   "tag": "A",
+   "benchmarkDevice": "t4"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "cpu",
+   "name": "CPU server",
+   "type": "edge",
+   "powerW": null,
+   "memoryGB": null,
+   "maxStreams": null,
+   "channels": null,
+   "priceId": "cpu-server",
+   "source": "Spec 5.5",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "pi5",
+   "name": "Raspberry Pi 5 (8 GB)",
+   "type": "edge",
+   "powerW": null,
+   "memoryGB": 8,
+   "maxStreams": null,
+   "channels": null,
+   "priceId": "pi5-kit",
+   "source": "Spec 5.5",
+   "date": "2026-12-01",
+   "tag": "A"
+  }
+ ],
+ "prices": [
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "fx",
+   "item": "Exchange rate",
+   "currency": "PKR",
+   "value": 276.3,
+   "low": null,
+   "high": null,
+   "unit": "PKR per USD",
+   "tag": "O",
+   "source": "State Bank of Pakistan (SRS Appendix C)",
+   "date": "2026-12-01",
+   "taxIncluded": "not recorded",
+   "staleDays": 90,
+   "hardware": false
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "orin-kit",
+   "item": "Jetson Orin Nano Super kit",
+   "currency": "PKR",
+   "value": 125000,
+   "low": 115199,
+   "high": 135000,
+   "unit": "per unit",
+   "tag": "R",
+   "source": "tejar.pk and mreeco, average",
+   "date": "2026-12-01",
+   "taxIncluded": "not recorded",
+   "staleDays": 60,
+   "hardware": true
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "aws-ondemand",
+   "item": "AWS g4dn.xlarge on-demand, Mumbai",
+   "currency": "USD",
+   "value": 0.579,
+   "low": null,
+   "high": null,
+   "unit": "USD per hour",
+   "tag": "O",
+   "source": "AWS price list",
+   "date": "2026-12-01",
+   "taxIncluded": "not recorded",
+   "staleDays": 90,
+   "hardware": false
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "aws-spot",
+   "item": "AWS g4dn.xlarge spot",
+   "currency": "USD",
+   "value": 0.2087,
+   "low": null,
+   "high": null,
+   "unit": "USD per hour",
+   "tag": "O",
+   "source": "AWS \"as low as\"",
+   "date": "2026-12-01",
+   "taxIncluded": "not recorded",
+   "staleDays": 90,
+   "hardware": false
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "aws-reserved",
+   "item": "AWS g4dn.xlarge reserved, 1 year",
+   "currency": "USD",
+   "value": 0.4,
+   "low": null,
+   "high": null,
+   "unit": "USD per hour",
+   "tag": "O",
+   "source": "AWS, about",
+   "date": "2026-12-01",
+   "taxIncluded": "not recorded",
+   "staleDays": 90,
+   "hardware": false
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "electricity",
+   "item": "Electricity",
+   "currency": "PKR",
+   "value": 50,
+   "low": null,
+   "high": null,
+   "unit": "PKR per kWh",
+   "tag": "A",
+   "source": "Tariff about Rs 45.43 plus adjustments",
+   "date": "2026-12-01",
+   "taxIncluded": "not recorded",
+   "staleDays": 90,
+   "hardware": false
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "s3",
+   "item": "AWS S3 storage",
+   "currency": "USD",
+   "value": 0.025,
+   "low": null,
+   "high": null,
+   "unit": "USD per GB-month",
+   "tag": "O",
+   "source": "AWS",
+   "date": "2026-12-01",
+   "taxIncluded": "not recorded",
+   "staleDays": 90,
+   "hardware": false
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "disk-4tb",
+   "item": "4 TB surveillance disk",
+   "currency": "PKR",
+   "value": 38500,
+   "low": 27500,
+   "high": 55000,
+   "unit": "per disk",
+   "tag": "R",
+   "source": "Three Pakistani shops, average",
+   "date": "2026-06-24",
+   "taxIncluded": "not recorded",
+   "staleDays": 60,
+   "hardware": true
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "t4-server",
+   "item": "T4 GPU server",
+   "currency": "PKR",
+   "value": null,
+   "low": null,
+   "high": null,
+   "unit": "per server",
+   "tag": "A",
+   "source": "Needs a vendor quote",
+   "date": null,
+   "taxIncluded": "not recorded",
+   "staleDays": 90,
+   "hardware": true
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "cpu-server",
+   "item": "CPU server",
+   "currency": "PKR",
+   "value": null,
+   "low": null,
+   "high": null,
+   "unit": "per unit",
+   "tag": "A",
+   "source": "Needs a vendor quote",
+   "date": null,
+   "taxIncluded": "not recorded",
+   "staleDays": 90,
+   "hardware": true
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "pi5-kit",
+   "item": "Raspberry Pi 5 (8 GB)",
+   "currency": "PKR",
+   "value": null,
+   "low": null,
+   "high": null,
+   "unit": "per unit",
+   "tag": "A",
+   "source": "Needs a vendor quote",
+   "date": null,
+   "taxIncluded": "not recorded",
+   "staleDays": 90,
+   "hardware": true
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "ups",
+   "item": "UPS per store",
+   "currency": "PKR",
+   "value": null,
+   "low": null,
+   "high": null,
+   "unit": "per store",
+   "tag": "A",
+   "source": "Needs a vendor quote",
+   "date": null,
+   "taxIncluded": "not recorded",
+   "staleDays": 90,
+   "hardware": true
+  }
+ ],
+ "assumptions": [
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "spares",
+   "label": "Spare units share",
+   "value": 0.05,
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "lifetimeYears",
+   "label": "Hardware lifetime",
+   "value": 5,
+   "unit": "years",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "accessories",
+   "label": "Accessories factor",
+   "value": 1.25,
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "maintenance",
+   "label": "Maintenance per year",
+   "value": 0.1,
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "overhead",
+   "label": "Overhead factor O",
+   "value": 1.3,
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "utilisation",
+   "label": "Target utilisation U",
+   "value": 0.7,
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "batching",
+   "label": "Batching",
+   "value": 1,
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "sampling",
+   "label": "Sampling interval",
+   "value": 2,
+   "unit": "s",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "personHeight",
+   "label": "Person height",
+   "value": 1.7,
+   "unit": "m",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "faceWidth",
+   "label": "Face width",
+   "value": 0.16,
+   "unit": "m",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "okFactor",
+   "label": "OK verdict at this multiple of the minimum",
+   "value": 1.5,
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "confidenceHigh",
+   "label": "High confidence below this assumed share",
+   "value": 0.25,
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "confidenceLow",
+   "label": "Low confidence above this assumed share",
+   "value": 0.5,
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "typicalWidth",
+   "label": "Typical scene widths (m)",
+   "value": {
+    "entrance": 2,
+    "exit": 2,
+    "counter": 4,
+    "aisle": 6,
+    "outdoor": 10,
+    "custom": 6
+   },
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "bitrateFloor",
+   "label": "Bitrate floors (Mbps)",
+   "value": {
+    "720p": {
+     "H.264": 1,
+     "H.265": 0.6
+    },
+    "1080p": {
+     "H.264": 2,
+     "H.265": 1.2
+    },
+    "4MP": {
+     "H.264": 3,
+     "H.265": 1.8
+    },
+    "4K": {
+     "H.264": 6,
+     "H.265": 3.5
+    }
+   },
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "bitrateDefault",
+   "label": "Default bitrates (Mbps)",
+   "value": {
+    "720p": {
+     "H.264": 2,
+     "H.265": 1
+    },
+    "1080p": {
+     "H.264": 4,
+     "H.265": 2
+    },
+    "4MP": {
+     "H.264": 6,
+     "H.265": 3
+    },
+    "4K": {
+     "H.264": 12,
+     "H.265": 6
+    }
+   },
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "widths",
+   "label": "Stream widths (px)",
+   "value": {
+    "720p": 1280,
+    "1080p": 1920,
+    "4MP": 2560,
+    "4K": 3840
+   },
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "subStream",
+   "label": "Sub-stream",
+   "value": {
+    "mbps": 0.5,
+    "width": 640
+   },
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "detectorInput",
+   "label": "Detector input width (px)",
+   "value": 640,
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "retentionSteps",
+   "label": "Retention steps (days)",
+   "value": [
+    90,
+    60,
+    45,
+    30,
+    21,
+    15,
+    10,
+    7,
+    5,
+    3,
+    2,
+    1
+   ],
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "speedSteps",
+   "label": "Internet speed steps (Mbps)",
+   "value": [
+    10,
+    20,
+    50,
+    100,
+    200
+   ],
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "diskGB",
+   "label": "Disk size (GB)",
+   "value": 4000,
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "smallSaving",
+   "label": "Small saving cut",
+   "value": 0.03,
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "cropKB",
+   "label": "Hybrid crop size",
+   "value": 30,
+   "unit": "KB",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "twoTierDays",
+   "label": "Full quality days in two-tier storage",
+   "value": 3,
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "assumedCapacity",
+   "label": "Design capacity used when none is typed",
+   "value": 5,
+   "unit": "people",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "capacityShown",
+   "label": "Capacities shown side by side when none is typed",
+   "value": [
+    2,
+    5,
+    10
+   ],
+   "unit": "",
+   "tag": "A",
+   "source": "Spec 18.3 placeholder",
+   "date": "2026-12-01"
+  }
+ ],
+ "useCases": [
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "1",
+   "name": "Presence",
+   "steps": [
+    "detector"
+   ],
+   "minPx": 25,
+   "basis": "detector",
+   "minFps": 1,
+   "minDetector": "nano",
+   "maxInterval": null,
+   "face": false,
+   "source": "Spec 4.1, 10.4, 11.3",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "2",
+   "name": "Counting",
+   "steps": [
+    "detector",
+    "tracker"
+   ],
+   "minPx": 63,
+   "basis": "detector",
+   "minFps": 3,
+   "minDetector": "nano",
+   "maxInterval": null,
+   "face": false,
+   "source": "Spec 4.1, 10.4, 11.3",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "3",
+   "name": "Queue and dwell time",
+   "steps": [
+    "detector",
+    "tracker"
+   ],
+   "minPx": 63,
+   "basis": "detector",
+   "minFps": 3,
+   "minDetector": "small",
+   "maxInterval": null,
+   "face": false,
+   "source": "Spec 4.1, 10.4, 11.3",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "4",
+   "name": "Heatmaps and paths",
+   "steps": [
+    "detector",
+    "tracker"
+   ],
+   "minPx": 63,
+   "basis": "detector",
+   "minFps": 3,
+   "minDetector": "small",
+   "maxInterval": null,
+   "face": false,
+   "source": "Spec 4.1, 10.4, 11.3",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "5",
+   "name": "Face detection",
+   "steps": [
+    "faceDetector"
+   ],
+   "minPx": 125,
+   "basis": "detector",
+   "minFps": 5,
+   "minDetector": "small",
+   "maxInterval": null,
+   "face": true,
+   "source": "Spec 4.1, 10.4, 11.3",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "6",
+   "name": "Face recognition",
+   "steps": [
+    "faceDetector",
+    "faceRecognizer"
+   ],
+   "minPx": 300,
+   "basis": "crop",
+   "minFps": 5,
+   "minDetector": "small",
+   "maxInterval": 4,
+   "face": true,
+   "source": "Spec 4.1, 10.4, 11.3",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "7",
+   "name": "Demographics",
+   "steps": [
+    "faceDetector",
+    "ageGender"
+   ],
+   "minPx": 200,
+   "basis": "crop",
+   "minFps": 5,
+   "minDetector": "small",
+   "maxInterval": 4,
+   "face": true,
+   "source": "Spec 4.1, 10.4, 11.3",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "8a",
+   "name": "Re-identification within a store",
+   "steps": [
+    "detector",
+    "tracker",
+    "reid"
+   ],
+   "minPx": 125,
+   "basis": "crop",
+   "minFps": 5,
+   "minDetector": "small",
+   "maxInterval": 4,
+   "face": false,
+   "source": "Spec 4.1, 10.4, 11.3",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "8b",
+   "name": "Re-identification across stores",
+   "steps": [
+    "detector",
+    "tracker",
+    "reid"
+   ],
+   "minPx": 125,
+   "basis": "crop",
+   "minFps": 5,
+   "minDetector": "small",
+   "maxInterval": 4,
+   "face": false,
+   "source": "Spec 4.1, 10.4, 11.3",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "9a",
+   "name": "Behaviour, pose-based",
+   "steps": [
+    "pose",
+    "skeleton"
+   ],
+   "minPx": 63,
+   "basis": "crop",
+   "minFps": 5,
+   "minDetector": "small",
+   "maxInterval": null,
+   "face": false,
+   "source": "Spec 4.1, 10.4, 11.3",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "9b",
+   "name": "Behaviour, video-clip",
+   "steps": [
+    "clip"
+   ],
+   "minPx": 63,
+   "basis": "detector",
+   "minFps": 5,
+   "minDetector": "small",
+   "maxInterval": null,
+   "face": false,
+   "source": "Spec 4.1, 10.4, 11.3",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "10",
+   "name": "Pose",
+   "steps": [
+    "pose"
+   ],
+   "minPx": 63,
+   "basis": "detector",
+   "minFps": 5,
+   "minDetector": "small",
+   "maxInterval": null,
+   "face": false,
+   "source": "Spec 4.1, 10.4, 11.3",
+   "date": "2026-12-01",
+   "tag": "A"
+  },
+  {
+   "status": "Active",
+   "version": 1,
+   "id": "11",
+   "name": "Staff or uniform",
+   "steps": [
+    "detector",
+    "uniform"
+   ],
+   "minPx": 63,
+   "basis": "crop",
+   "minFps": 5,
+   "minDetector": "small",
+   "maxInterval": null,
+   "face": false,
+   "source": "Spec 4.1, 10.4, 11.3",
+   "date": "2026-12-01",
+   "tag": "A"
+  }
+ ],
+ "steps": {
+  "detector": {
+   "name": "Detector",
+   "kind": "frame",
+   "heavy": false,
+   "model": null
+  },
+  "tracker": {
+   "name": "Tracker",
+   "kind": "frame",
+   "heavy": false,
+   "model": "bytetrack"
+  },
+  "faceDetector": {
+   "name": "Face detector",
+   "kind": "frame",
+   "heavy": false,
+   "model": "scrfd-0.5g"
+  },
+  "faceRecognizer": {
+   "name": "Face recognizer",
+   "kind": "face",
+   "heavy": true,
+   "model": "arcface-r50"
+  },
+  "ageGender": {
+   "name": "Age/gender head",
+   "kind": "face",
+   "heavy": true,
+   "model": "head"
+  },
+  "reid": {
+   "name": "Re-ID model",
+   "kind": "person",
+   "heavy": true,
+   "model": null
+  },
+  "pose": {
+   "name": "Pose model",
+   "kind": "frame",
+   "heavy": false,
+   "model": null
+  },
+  "skeleton": {
+   "name": "Skeleton classifier",
+   "kind": "person",
+   "heavy": true,
+   "model": null
+  },
+  "clip": {
+   "name": "Clip model",
+   "kind": "clip",
+   "heavy": true,
+   "model": null
+  },
+  "uniform": {
+   "name": "Uniform classifier",
+   "kind": "person",
+   "heavy": false,
+   "model": null
+  }
+ },
+ "matrix": {
+  "1": {
+   "instore": "Y",
+   "central": "Y",
+   "cloud": "Y",
+   "hybrid": "Y",
+   "aicamera": "Y",
+   "airecorder": "P*",
+   "open": "P*"
+  },
+  "2": {
+   "instore": "Y",
+   "central": "Y",
+   "cloud": "Y",
+   "hybrid": "Y",
+   "aicamera": "P*",
+   "airecorder": "P*",
+   "open": "P*"
+  },
+  "3": {
+   "instore": "Y",
+   "central": "Y",
+   "cloud": "Y",
+   "hybrid": "Y",
+   "aicamera": "P*",
+   "airecorder": "P*",
+   "open": "P*"
+  },
+  "4": {
+   "instore": "Y",
+   "central": "Y",
+   "cloud": "Y",
+   "hybrid": "Y",
+   "aicamera": "N",
+   "airecorder": "P*",
+   "open": "P*"
+  },
+  "5": {
+   "instore": "Y",
+   "central": "Y",
+   "cloud": "Y",
+   "hybrid": "Y",
+   "aicamera": "N",
+   "airecorder": "P*",
+   "open": "P*"
+  },
+  "6": {
+   "instore": "Y",
+   "central": "Y",
+   "cloud": "Y",
+   "hybrid": "Y",
+   "aicamera": "N",
+   "airecorder": "P*",
+   "open": "P*"
+  },
+  "7": {
+   "instore": "Y",
+   "central": "Y",
+   "cloud": "Y",
+   "hybrid": "Y",
+   "aicamera": "N",
+   "airecorder": "P*",
+   "open": "P*"
+  },
+  "10": {
+   "instore": "Y",
+   "central": "Y",
+   "cloud": "Y",
+   "hybrid": "Y",
+   "aicamera": "N",
+   "airecorder": "N",
+   "open": "P*"
+  },
+  "11": {
+   "instore": "Y",
+   "central": "Y",
+   "cloud": "Y",
+   "hybrid": "Y",
+   "aicamera": "N",
+   "airecorder": "P*",
+   "open": "P*"
+  },
+  "8a": {
+   "instore": "Y",
+   "central": "Y",
+   "cloud": "Y",
+   "hybrid": "Y",
+   "aicamera": "N",
+   "airecorder": "N",
+   "open": "P*"
+  },
+  "8b": {
+   "instore": "N",
+   "central": "Y",
+   "cloud": "Y",
+   "hybrid": "Y",
+   "aicamera": "N",
+   "airecorder": "N",
+   "open": "N"
+  },
+  "9a": {
+   "instore": "Y",
+   "central": "Y",
+   "cloud": "Y",
+   "hybrid": "Y",
+   "aicamera": "N",
+   "airecorder": "N",
+   "open": "P*"
+  },
+  "9b": {
+   "instore": "Y",
+   "central": "Y",
+   "cloud": "Y",
+   "hybrid": "P",
+   "aicamera": "N",
+   "airecorder": "N",
+   "open": "P*"
+  }
+ },
+ "options": {
+  "instore": {
+   "name": "On-premises per store",
+   "colour": "#0072B2"
+  },
+  "central": {
+   "name": "Centralized",
+   "colour": "#E69F00"
+  },
+  "cloud": {
+   "name": "Cloud",
+   "colour": "#009E73"
+  },
+  "hybrid": {
+   "name": "Hybrid",
+   "colour": "#CC79A7"
+  },
+  "aicamera": {
+   "name": "AI camera",
+   "colour": "#56B4E9"
+  },
+  "airecorder": {
+   "name": "AI recorder",
+   "colour": "#D55E00"
+  },
+  "open": {
+   "name": "Open platform",
+   "colour": "#7A6F9B"
+  }
+ },
+ "levers": [
+  {
+   "id": "L1",
+   "name": "Spot instances",
+   "risk": "Medium",
+   "tradeOff": "The provider may take instances back (about 15 to 20% interruption rating for g4dn). Spare capacity is not in the saving."
+  },
+  {
+   "id": "L2",
+   "name": "Reserved instances",
+   "risk": "Medium",
+   "tradeOff": "One-year commitment."
+  },
+  {
+   "id": "L3",
+   "name": "Smaller detector",
+   "risk": "Medium",
+   "tradeOff": "Lower accuracy."
+  },
+  {
+   "id": "L4",
+   "name": "Lower analysis FPS",
+   "risk": "Medium",
+   "tradeOff": "Fast events may be missed."
+  },
+  {
+   "id": "L5",
+   "name": "Longer sampling interval",
+   "risk": "Medium",
+   "tradeOff": "Slower reaction. A person who passes quickly may be missed."
+  },
+  {
+   "id": "L6",
+   "name": "H.265 instead of H.264",
+   "risk": "Low",
+   "tradeOff": "Needs camera support and a settings change."
+  },
+  {
+   "id": "L7",
+   "name": "Send the sub-stream",
+   "risk": "Medium",
+   "tradeOff": "Smaller pictures lower accuracy, especially for faces."
+  },
+  {
+   "id": "L8",
+   "name": "Cheaper cloud region",
+   "risk": "Medium",
+   "tradeOff": "Network delay is not measured."
+  },
+  {
+   "id": "L9",
+   "name": "Cheaper device",
+   "risk": "Medium",
+   "tradeOff": "Different speed, support and warranty."
+  },
+  {
+   "id": "L10",
+   "name": "Longer interval at peak only",
+   "risk": "Medium",
+   "tradeOff": "Slower results for people during peak hours only."
+  },
+  {
+   "id": "L11",
+   "name": "Store video in the store",
+   "risk": "Medium",
+   "tradeOff": "Disks must be bought and kept working. Footage can be lost."
+  },
+  {
+   "id": "L12",
+   "name": "Store video at a central site",
+   "risk": "Medium",
+   "tradeOff": "Needs a server room and enough uplink."
+  },
+  {
+   "id": "L13",
+   "name": "Shorter retention",
+   "risk": "Medium",
+   "tradeOff": "Older video is no longer available."
+  },
+  {
+   "id": "L14",
+   "name": "Record events only",
+   "risk": "Medium",
+   "tradeOff": "Video between events is lost."
+  },
+  {
+   "id": "L15",
+   "name": "Two-tier quality",
+   "risk": "Medium",
+   "tradeOff": "Older video has lower quality."
+  },
+  {
+   "id": "L16",
+   "name": "Cheaper cloud storage class",
+   "risk": "Medium",
+   "tradeOff": "Getting old video back costs extra and is slow."
+  },
+  {
+   "id": "L17",
+   "name": "Full video on selected roles only",
+   "risk": "Medium",
+   "tradeOff": "No full replay on those cameras."
+  },
+  {
+   "id": "L18",
+   "name": "Store sub-stream quality",
+   "risk": "Medium",
+   "tradeOff": "Smaller pictures lower accuracy, especially for faces."
+  }
+ ],
+ "warnings": [
+  {
+   "code": "WN-01",
+   "severity": "Blocking",
+   "title": "Required input missing",
+   "text": "Enter the missing fields to rank this option."
+  },
+  {
+   "code": "WN-02",
+   "severity": "Blocking",
+   "title": "Use case not possible on this option",
+   "text": "This option cannot do a selected use case."
+  },
+  {
+   "code": "WN-03",
+   "severity": "Blocking",
+   "title": "Uplink too slow",
+   "text": "The store upload is too slow. Use the sub-stream or upgrade to the suggested speed."
+  },
+  {
+   "code": "WN-04",
+   "severity": "Blocking",
+   "title": "No benchmark time",
+   "text": "No device has a time for a required step."
+  },
+  {
+   "code": "WN-05",
+   "severity": "Caution",
+   "title": "Use case only partly supported",
+   "text": "Check the product specification before relying on it."
+  },
+  {
+   "code": "WN-06",
+   "severity": "Caution",
+   "title": "Video quality Marginal or Not enough",
+   "text": "Use a higher resolution, a narrower scene or a bigger detector input."
+  },
+  {
+   "code": "WN-07",
+   "severity": "Caution",
+   "title": "Quality uses an assumed distance or view",
+   "text": "Enter the real scene width and camera view."
+  },
+  {
+   "code": "WN-08",
+   "severity": "Caution",
+   "title": "Bitrate below the floor",
+   "text": "Compression may blur detail."
+  },
+  {
+   "code": "WN-09",
+   "severity": "Caution",
+   "title": "Decode streams exceed the device limit",
+   "text": "Devices were added to pass the check."
+  },
+  {
+   "code": "WN-10",
+   "severity": "Caution",
+   "title": "Spot price can be interrupted",
+   "text": "Instances can be taken back by the provider."
+  },
+  {
+   "code": "WN-11",
+   "severity": "Caution",
+   "title": "Price is stale",
+   "text": "Get a new price."
+  },
+  {
+   "code": "WN-12",
+   "severity": "Caution",
+   "title": "Exchange rate refresh failed",
+   "text": "The last good rate stays in use."
+  },
+  {
+   "code": "WN-13",
+   "severity": "Caution",
+   "title": "Old price snapshot",
+   "text": "Recalculate with current prices."
+  },
+  {
+   "code": "WN-14",
+   "severity": "Note",
+   "title": "Peak or capacity assumed",
+   "text": "Enter the design capacity for each camera."
+  },
+  {
+   "code": "WN-15",
+   "severity": "Note",
+   "title": "Benchmark derived, assumed or not device-specific",
+   "text": "Verify the speed in a pilot."
+  },
+  {
+   "code": "WN-16",
+   "severity": "Note",
+   "title": "Items not included",
+   "text": "These items are set to none."
+  },
+  {
+   "code": "WN-17",
+   "severity": "Note",
+   "title": "Savings estimate",
+   "text": "Estimate. Verify with a one-store pilot before buying."
+  },
+  {
+   "code": "WN-18",
+   "severity": "Note",
+   "title": "Final accuracy needs a pilot",
+   "text": "Lighting, motion, angle and weather are not modelled."
+  },
+  {
+   "code": "WN-19",
+   "severity": "Note",
+   "title": "Ranges overlap",
+   "text": "The cheapest option in the worst case can cost more than the next one in the best case."
+  },
+  {
+   "code": "WN-20",
+   "severity": "Note",
+   "title": "Stream limit unknown",
+   "text": "The device has no maximum decode streams value, so no check was made."
+  },
+  {
+   "code": "WN-21",
+   "severity": "Caution",
+   "title": "Licence",
+   "text": "Ultralytics YOLO is AGPL-3.0 (an Enterprise licence is needed for closed commercial use). InsightFace pretrained models are for research unless licensed. Licence fees are not included."
+  },
+  {
+   "code": "WN-22",
+   "severity": "Caution",
+   "title": "Privacy",
+   "text": "Check the legal and privacy rules separately. The calculator does not judge them."
+  },
+  {
+   "code": "WN-23",
+   "severity": "Caution",
+   "title": "Camera streaming",
+   "text": "Cameras or recorders must be able to send streams (RTSP or ONVIF)."
+  },
+  {
+   "code": "WN-24",
+   "severity": "Caution",
+   "title": "Delay",
+   "text": "Delay is not measured. Test it in the pilot."
+  },
+  {
+   "code": "WN-25",
+   "severity": "Caution",
+   "title": "Outages",
+   "text": "Analysis stops in an internet or power cut without a backup link or UPS."
+  },
+  {
+   "code": "WN-26",
+   "severity": "Caution",
+   "title": "Tax unknown",
+   "text": "A price may leave out sales tax or import duty."
+  },
+  {
+   "code": "WN-27",
+   "severity": "Caution",
+   "title": "Local storage risk",
+   "text": "Footage can be lost to theft, fire or disk failure. Failed disks must be replaced."
+  }
+ ]
+}
